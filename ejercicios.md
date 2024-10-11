@@ -48,36 +48,30 @@ Vamos a esta traza capturada, en general. Observa con Wireshark que solo hay paq
 
 Para responder ls preguntas, si te ayuda, mira las estadísticas generales que aparecen en el menú de `Statistics`. En el apartado de jerarquía de protocolos (`Protocol Hierarchy`) se puede ver, por ejemplo, el número de paquetes y el tráfico correspondiente a los distintos protocolos.
 
-* ¿Cuántos paquetes componen la captura?: 
-* 252
-* ¿Cuánto tiempo dura la captura?:
-* 6.69 segundos
-* Aproximadamente, ¿cuántos paquetes se envían por segundo?:
-* 37.6
-* ¿Entre qué direcciones IP se están enviando los paquetes?:
-* 192.168.46.1 con 100.1.2.3 y 192.168.46.2 con 101.1.2.4
-* ¿Qué protocolos de nivel de red aparecen en la captura?:
-* IPv4
-* ¿Qué protocolos de nivel de transporte aparecen en la captura?:
-* UDP
-* ¿Qué protocolos de nivel de aplicación aparecen en la captura?:
-* RTP
+* ¿Cuántos paquetes componen la captura?: 252
+* ¿Cuánto tiempo dura la captura?: 6.69 segundos
+* Aproximadamente, ¿cuántos paquetes se envían por segundo?: 37.6
+* ¿Entre qué direcciones IP se están enviando los paquetes?: 192.168.46.1 con 100.1.2.3 y 192.168.46.2 con 101.1.2.4
+* ¿Qué protocolos de nivel de red aparecen en la captura?: IPv4
+* ¿Qué protocolos de nivel de transporte aparecen en la captura?: UDP
+* ¿Qué protocolos de nivel de aplicación aparecen en la captura?: RTP
+
 Responde a estas preguntas en el fichero `ejercicios.md` en el repositorio clonado a partir de tu repositorio de entrega. Genera a partir de él el fichero `respuestas.md`, como se indicó al principio de este enunciado.  Al terminar el ejercicio haz un commit de ambos ficheros, con el comentario "Ejercicio 3".
 
 ## Ejercicio 4. Análisis de un paquete
 
 Elige un número aleatorio entre 1 y 250. Le llamaremos N.
 
-* Número aleatorio elegido (N):
+* Número aleatorio elegido (N): 224
 
 Llamemos P al paquete RTP de la traza que tiene como número de secuencia el número N. Llamamos máquina A la máquina origen del paquete P, y máquina B a la máquina destino del paquete P.
 
-* Dirección IP de la máquina A:
-* Dirección IP de la máquina B:
-* Puerto UDP desde el que se envía el paquete:
-* Puerto UDP hacia el que se envía el paquete:
-* SSRC del paquete:
-* Tipo de datos en el paquete RTP (según indica el campo correspondiente):
+* Dirección IP de la máquina A: 192.168.46.2 
+* Dirección IP de la máquina B: 101.1.2.4
+* Puerto UDP desde el que se envía el paquete: 46985
+* Puerto UDP hacia el que se envía el paquete: 1234
+* SSRC del paquete: 0xB2A26E19
+* Tipo de datos en el paquete RTP (según indica el campo correspondiente): GSM 06.10
 
 Sigue respondiendo a estas preguntas en el fichero `ejercicios.md` en el repositorio clonado a partir de tu repositorio de entrega. Genera a partir de él el fichero `respuestas.md`, como se indicó al principio de este enunciado.  Al terminar el ejercicio haz un commit de ambos ficheros, con el comentario "Ejercicio 4".
 
