@@ -93,10 +93,10 @@ Todas estas preguntas, para el flujo F.
 
 Llamamos "diferencia" al tiempo (en segundos) entre el momento en que llega un paquete y el momento en que "debería" haber llegado (si hubiera tardado en transmitirse exactamente lo mismo que el paquete anterior).
 
-* ¿Cuál es la diferencia máxima en el flujo?:
-* ¿Cuál es el jitter medio del flujo?:
-* ¿Cuántos paquetes del flujo se han perdido?:
-* ¿Cuánto tiempo (aproximadamente) está el jitter por encima de 0.4 ms?:
+* ¿Cuál es la diferencia máxima en el flujo?: 0.069197 ms
+* ¿Cuál es el jitter medio del flujo?: 0.050652 ms
+* ¿Cuántos paquetes del flujo se han perdido?: 0
+* ¿Cuánto tiempo (aproximadamente) está el jitter por encima de 0.4 ms?: 2.18 segundos
 
 Sigue respondiendo a estas preguntas en el fichero `ejercicios.md` en el repositorio clonado a partir de tu repositorio de entrega. Genera a partir de él el fichero `respuestas.md`, como se indicó al principio de este enunciado.  Al terminar el ejercicio haz un commit de ambos ficheros, con el comentario "Ejercicio 6".
 
