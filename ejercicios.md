@@ -79,11 +79,11 @@ Sigue respondiendo a estas preguntas en el fichero `ejercicios.md` en el reposit
 
 Usando el menú Telephony | RTP puedes ver cuántos flujos (streams) RTP tenemos en la traza capturada. Verás que hay dos.  Si el primer número de tu DNI o NIE es impar, elige la primera. Si es par, la segunda. Llamaremos a este flujo F, y F2 al otro flujo. 
 
-* ¿Cuál es el primer número de tu DNI / NIE?:
-* ¿Cuántos paquetes hay en el flujo F?:
-* ¿El origen del flujo F es la máquina A o B?:
-* ¿Cuál es el puerto UDP de destino del flujo F?:
-* ¿Cuántos segundos dura el flujo F?:
+* ¿Cuál es el primer número de tu DNI / NIE?: 5
+* ¿Cuántos paquetes hay en el flujo F?: 126
+* ¿El origen del flujo F es la máquina A o B?: A
+* ¿Cuál es el puerto UDP de destino del flujo F?: 1234
+* ¿Cuántos segundos dura el flujo F?: 2.50
 
 Sigue respondiendo a estas preguntas en el fichero `ejercicios.md` en el repositorio clonado a partir de tu repositorio de entrega. Genera a partir de él el fichero `respuestas.md`, como se indicó al principio de este enunciado.  Al terminar el ejercicio haz un commit de ambos ficheros, con el comentario "Ejercicio 5".
 
