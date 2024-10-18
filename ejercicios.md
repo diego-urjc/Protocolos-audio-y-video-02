@@ -134,12 +134,12 @@ Sigue respondiendo a estas preguntas en el fichero `ejercicios.md` en el reposit
 
 Abre ahora la captura `rtp.pcap` que has realizado en el ejercico anterior con Wireshark. Localiza el flujo RTP que has capturado y contesta a estas preguntas:
 
-* ¿Cuántos paquetes RTP hay en el flujo?:
-* ¿Cuál es el SSRC del flujo?:
-* ¿En qué momento (en ms) de la traza comienza el flujo?
-* ¿Qué número de secuencia tiene el primer paquete del flujo?
-* ¿Cuál es el jitter medio del flujo?:
-* ¿Cuántos paquetes del flujo se han perdido?:
+* ¿Cuántos paquetes RTP hay en el flujo?: 379
+* ¿Cuál es el SSRC del flujo?: 0x1c29b556
+* ¿En qué momento (en ms) de la traza comienza el flujo? 2.825419 s
+* ¿Qué número de secuencia tiene el primer paquete del flujo? 31583
+* ¿Cuál es el jitter medio del flujo?: 0 ms
+* ¿Cuántos paquetes del flujo se han perdido?: 0
 
 Sigue respondiendo a estas preguntas en el fichero `ejercicios.md` en el repositorio clonado a partir de tu repositorio de entrega. Genera a partir de él el fichero `respuestas.md`, como se indicó al principio de este enunciado.  Al terminar el ejercicio haz un commit de ambos ficheros, con el comentario "Ejercicio 9".
 
