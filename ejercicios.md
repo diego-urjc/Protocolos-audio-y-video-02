@@ -124,9 +124,9 @@ gst-launch-1.0  -v filesrc location = recording.wav ! wavparse ! audioconvert ! 
 
 Antes de ejecutar el comando, realiza una captura (con Wireshark) en el dispositivo adecuado, de forma que tengas en ella todos los paquetes que se transmitan. Justo antes de hacerlo, ejecuta el comando `date` para obtener la fecha y hora de tu máquina. Guarda tu captura en el fichero `rtp.pcap`.
 
-* Salida del comando `date`:
-* Número total de paquetes en la captura:
-* Duración total de la captura (en segundos):
+* Salida del comando `date`: vie 18 oct 2024 11:53:04 CEST
+* Número total de paquetes en la captura: 1174
+* Duración total de la captura (en segundos): 7.26
 
 Sigue respondiendo a estas preguntas en el fichero `ejercicios.md` en el repositorio clonado a partir de tu repositorio de entrega. Genera a partir de él el fichero `respuestas.md`, como se indicó al principio de este enunciado.  Al terminar el ejercicio haz un commit de ambos ficheros, y del fichero `rtp.pcap`, con el comentario "Ejercicio 8".
 
