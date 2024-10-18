@@ -104,11 +104,11 @@ Sigue respondiendo a estas preguntas en el fichero `ejercicios.md` en el reposit
 
 Llamemos PF al paquete de la traza que tiene como número de secuencia el número N que elegiste antes. Para el paquete PF:
 
-* ¿Cuál es su número de secuencia dentro del flujo RTP?:
-* ¿Ha llegado pronto o tarde, con respecto a cuando habría debido llegar?:
-* ¿Qué jitter se ha calculado para ese paquete?
-* ¿Qué timestamp tiene ese paquete?
-* ¿Por qué número hexadecimal empieza sus datos de audio?
+* ¿Cuál es su número de secuencia dentro del flujo RTP?: 31641
+* ¿Ha llegado pronto o tarde, con respecto a cuando habría debido llegar?: Pronto
+* ¿Qué jitter se ha calculado para ese paquete? 0.046
+* ¿Qué timestamp tiene ese paquete? 3001658929
+* ¿Por qué número hexadecimal empieza sus datos de audio? d57e71bd9ad8a4592c92cf8bee1d75ee56c1572a156082f7b3f
 
 Sigue respondiendo a estas preguntas en el fichero `ejercicios.md` en el repositorio clonado a partir de tu repositorio de entrega. Genera a partir de él el fichero `respuestas.md`, como se indicó al principio de este enunciado.  Al terminar el ejercicio haz un commit de ambos ficheros, con el comentario "Ejercicio 7".
 
