@@ -136,7 +136,7 @@ Abre ahora la captura `rtp.pcap` que has realizado en el ejercico anterior con W
 
 * ¿Cuántos paquetes RTP hay en el flujo?: 379
 * ¿Cuál es el SSRC del flujo?: 0x1c29b556
-* ¿En qué momento (en ms) de la traza comienza el flujo? 2.825419 s
+* ¿En qué momento (en ms) de la traza comienza el flujo? 2825.41 ms
 * ¿Qué número de secuencia tiene el primer paquete del flujo? 31583
 * ¿Cuál es el jitter medio del flujo?: 0 ms
 * ¿Cuántos paquetes del flujo se han perdido?: 0
