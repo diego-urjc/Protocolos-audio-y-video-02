@@ -147,14 +147,14 @@ Sigue respondiendo a estas preguntas en el fichero `ejercicios.md` en el reposit
 
 Una vez hayáis entregado la práctica, elige la práctica de un compañero que haya realizado los ejercicios 8 y 9, y utiliza su captura `rtp.pcap`. Copiala a un fichero `rtp2.pcap`, que abrirás más tarde con Wireshark. Responde la siguiente pregunta con el identificador de usuario del repositorio de GitLab que has usado.
 
-* ¿De quién es la captura que estás usando?:
+* ¿De quién es la captura que estás usando?: p.rivero.2021
 
 Ahora, compara esa captura con la que hiciste tú en el ejercicio 8. En las siguientes preguntas, utiliza un número positivo si más (o mayor), número negativo si menos (o menor):
 
-* ¿Cuántos paquetes de más o de menos tiene que la tuya? (toda la captura):
-* ¿Cuántos paquetes de más o de menos tiene el flujo RTP que el tuyo?:
-* ¿Qué diferencia hay entre el número de secuencia del primer paquete de su flujo RTP con respecto al tuyo?:
-* En general, ¿que diferencias encuentras entre su flujo RTP y el tuyo?:
+* ¿Cuántos paquetes de más o de menos tiene que la tuya? (toda la captura): 359
+* ¿Cuántos paquetes de más o de menos tiene el flujo RTP que el tuyo?: 0
+* ¿Qué diferencia hay entre el número de secuencia del primer paquete de su flujo RTP con respecto al tuyo?: -3980
+* En general, ¿que diferencias encuentras entre su flujo RTP y el tuyo?: La diferencia principal está en los números de secuencia, que son muy diferentes, y en que mi flujo rtp empieza a los 2.82 segundos y el suyo a los 6.02 segundos.
 
 Sigue respondiendo a estas preguntas en el fichero `ejercicios.md` en el repositorio clonado a partir de tu repositorio de entrega. Genera a partir de él el fichero `respuestas.md`, como se indicó al principio de este enunciado.  Al terminar el ejercicio haz un commit de ambos ficheros, y del fichero `rtp2.pcap`, con el comentario "Ejercicio 10".
 
