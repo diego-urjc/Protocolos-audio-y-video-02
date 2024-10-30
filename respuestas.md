@@ -43,8 +43,8 @@
 * ¿Cuál es el jitter medio del flujo?: 0 ms
 * ¿Cuántos paquetes del flujo se han perdido?: 0
 ## Ejercicio 10 (segundo periodo). Analiza la captura de un compañero
-* ¿De quién es la captura que estás usando?:
-* ¿Cuántos paquetes de más o de menos tiene que la tuya? (toda la captura):
-* ¿Cuántos paquetes de más o de menos tiene el flujo RTP que el tuyo?:
-* ¿Qué diferencia hay entre el número de secuencia del primer paquete de su flujo RTP con respecto al tuyo?:
-* En general, ¿que diferencias encuentras entre su flujo RTP y el tuyo?:
+* ¿De quién es la captura que estás usando?: p.rivero.2021
+* ¿Cuántos paquetes de más o de menos tiene que la tuya? (toda la captura): 359
+* ¿Cuántos paquetes de más o de menos tiene el flujo RTP que el tuyo?: 0
+* ¿Qué diferencia hay entre el número de secuencia del primer paquete de su flujo RTP con respecto al tuyo?: -3980
+* En general, ¿que diferencias encuentras entre su flujo RTP y el tuyo?: La diferencia principal está en los números de secuencia, que son muy diferentes, y en que mi flujo rtp empieza a los 2.82 segundos y el suyo a los 6.02 segundos.
